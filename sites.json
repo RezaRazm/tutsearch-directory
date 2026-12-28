@@ -1,0 +1,1930 @@
+{
+  "source": "https://tutsearch.net/list-of-tutorial-sites",
+  "updated": "2026-12-28",
+  "total_sites": 120,
+  "disciplines": [
+    {
+      "id": "css-layout",
+      "label": "CSS & Layout",
+      "shortLabel": "CSS & Layout",
+      "blurb": "Grid, Flexbox, container queries, typography, and modern platform styling.",
+      "sampleQuery": "css grid"
+    },
+    {
+      "id": "javascript-ts",
+      "label": "JavaScript & TypeScript",
+      "shortLabel": "JS & TS",
+      "blurb": "Core language references, React, Astro, DOM APIs, and type-safe patterns.",
+      "sampleQuery": "typescript"
+    },
+    {
+      "id": "web-design-ui",
+      "label": "Web Design & UI/UX",
+      "shortLabel": "Web Design",
+      "blurb": "Interface craft, Figma workflows, design systems, and accessible components.",
+      "sampleQuery": "design systems"
+    },
+    {
+      "id": "ai-tools",
+      "label": "AI Tools & Engineering",
+      "shortLabel": "AI Tools",
+      "blurb": "Practical prompt engineering, LLM APIs, coding assistants, and local models.",
+      "sampleQuery": "ai coding"
+    },
+    {
+      "id": "seo-performance",
+      "label": "SEO, Performance & Analytics",
+      "shortLabel": "SEO & Speed",
+      "blurb": "Core Web Vitals, technical crawling, structured data, and search visibility.",
+      "sampleQuery": "core web vitals"
+    },
+    {
+      "id": "photoshop-photo",
+      "label": "Photoshop & Image Editing",
+      "shortLabel": "Photoshop",
+      "blurb": "Colour grading, retouching, masking, compositing, and web image preparation.",
+      "sampleQuery": "photoshop colour enhancement"
+    },
+    {
+      "id": "illustrator-vector",
+      "label": "Illustrator, Vector & Type",
+      "shortLabel": "Vector & Type",
+      "blurb": "SVG craft, logo construction, pen-tool mastery, and digital typography.",
+      "sampleQuery": "svg vector"
+    },
+    {
+      "id": "video-motion",
+      "label": "Video, Premiere & Motion",
+      "shortLabel": "Video & Motion",
+      "blurb": "Premiere Pro effects, DaVinci Resolve grading, After Effects, and 3D.",
+      "sampleQuery": "adobe premiere special effects"
+    },
+    {
+      "id": "backend-devops",
+      "label": "Backend, Git & DevOps",
+      "shortLabel": "Backend & Git",
+      "blurb": "Edge hosting, SQL, Git workflows, Linux fundamentals, and API security.",
+      "sampleQuery": "cloudflare pages"
+    }
+  ],
+  "sites": [
+    {
+      "id": "mdn-css",
+      "name": "MDN Web Docs \u2014 CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Authoritative property specifications, interactive live boxes, and structured CSS learning pathways.",
+      "tags": [
+        "css",
+        "reference",
+        "flexbox",
+        "grid",
+        "selectors",
+        "mdn"
+      ],
+      "featured": true
+    },
+    {
+      "id": "web-dev-css",
+      "name": "web.dev \u2014 Learn CSS",
+      "url": "https://web.dev/learn/css",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Step-by-step evergreen CSS course covering box model, logical properties, cascade layers, and modern colour spaces.",
+      "tags": [
+        "css",
+        "course",
+        "google",
+        "layout",
+        "oklch"
+      ],
+      "featured": true
+    },
+    {
+      "id": "css-tricks",
+      "name": "CSS-Tricks",
+      "url": "https://css-tricks.com",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Long-running front-end reference famous for its visual Flexbox and CSS Grid almanacs and practical layout snippets.",
+      "tags": [
+        "css",
+        "flexbox",
+        "grid",
+        "almanac",
+        "snippets"
+      ],
+      "featured": true
+    },
+    {
+      "id": "josh-comeau",
+      "name": "Josh W. Comeau",
+      "url": "https://www.joshwcomeau.com/tutorials/css/",
+      "discipline": "css-layout",
+      "pricing": "Freemium",
+      "level": "Intermediate",
+      "description": "Interactive essays with live sliders that unpack stacking contexts, CSS Grid mental models, and fluid shadows.",
+      "tags": [
+        "css",
+        "interactive",
+        "grid",
+        "flexbox",
+        "animation"
+      ],
+      "featured": true
+    },
+    {
+      "id": "moderncss",
+      "name": "ModernCSS.dev",
+      "url": "https://moderncss.dev",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Stephanie Eckles\u2019s practical recipes replacing legacy CSS hacks with modern subgrid, container queries, and custom controls.",
+      "tags": [
+        "css",
+        "modern",
+        "container queries",
+        "forms",
+        "recipes"
+      ]
+    },
+    {
+      "id": "every-layout",
+      "name": "Every Layout",
+      "url": "https://every-layout.dev",
+      "discipline": "css-layout",
+      "pricing": "Freemium",
+      "level": "Intermediate",
+      "description": "Algorithmic, breakpoint-free layout primitives (Stack, Cluster, Sidebar, Switcher) built around intrinsic web design.",
+      "tags": [
+        "layout",
+        "intrinsic design",
+        "css",
+        "responsive"
+      ]
+    },
+    {
+      "id": "ishadeed",
+      "name": "Ahmad Shadeed \u2014 Defensive CSS",
+      "url": "https://ishadeed.com",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Deep visual walkthroughs of real-world edge cases: overlong titles, RTL layouts, sticky headers, and container queries.",
+      "tags": [
+        "css",
+        "defensive css",
+        "debugging",
+        "container queries"
+      ]
+    },
+    {
+      "id": "kevin-powell",
+      "name": "Kevin Powell \u2014 CSS Tutorials",
+      "url": "https://www.kevinpowell.co",
+      "discipline": "css-layout",
+      "pricing": "Freemium",
+      "level": "All levels",
+      "description": "Clear video and written walkthroughs focused on semantic CSS, custom properties, and responsive layout craft.",
+      "tags": [
+        "css",
+        "video",
+        "responsive",
+        "beginner",
+        "layout"
+      ]
+    },
+    {
+      "id": "grid-by-example",
+      "name": "Grid by Example",
+      "url": "https://gridbyexample.com",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Rachel Andrew\u2019s focused library of live CSS Grid patterns, subgrid demos, and short concept videos.",
+      "tags": [
+        "css grid",
+        "subgrid",
+        "patterns",
+        "examples"
+      ]
+    },
+    {
+      "id": "smashing-css",
+      "name": "Smashing Magazine \u2014 CSS",
+      "url": "https://www.smashingmagazine.com/category/css/",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "In-depth editorial guides on CSS architecture, print stylesheets, typography, and progressive enhancement.",
+      "tags": [
+        "css",
+        "editorial",
+        "architecture",
+        "typography"
+      ]
+    },
+    {
+      "id": "tailwind-docs",
+      "name": "Tailwind CSS Documentation",
+      "url": "https://tailwindcss.com/docs",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Fast utility reference covering Tailwind v4 CSS-first configuration, theme variables, and responsive grid utilities.",
+      "tags": [
+        "tailwind",
+        "css",
+        "utility",
+        "design tokens"
+      ]
+    },
+    {
+      "id": "piccalilli",
+      "name": "Piccalilli",
+      "url": "https://piccalil.li",
+      "discipline": "css-layout",
+      "pricing": "Freemium",
+      "level": "Intermediate",
+      "description": "Andy Bell\u2019s front-end publication dedicated to CUBE CSS, fluid type scales, and resilient HTML/CSS foundations.",
+      "tags": [
+        "css",
+        "cube css",
+        "fluid typography",
+        "html"
+      ]
+    },
+    {
+      "id": "css-irl",
+      "name": "CSS { In Real Life }",
+      "url": "https://css-irl.info",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Michelle Barker\u2019s tutorials exploring creative CSS layout, scroll-driven animations, masking, and colour functions.",
+      "tags": [
+        "css",
+        "scroll animation",
+        "clip-path",
+        "creative"
+      ]
+    },
+    {
+      "id": "flexbox-froggy",
+      "name": "Flexbox Froggy",
+      "url": "https://flexboxfroggy.com",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "24-level interactive puzzle game that builds instant muscle memory for align-items, justify-content, and flex-direction.",
+      "tags": [
+        "flexbox",
+        "game",
+        "beginner",
+        "interactive"
+      ]
+    },
+    {
+      "id": "javascript-info",
+      "name": "The Modern JavaScript Tutorial",
+      "url": "https://javascript.info",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Comprehensive, cleanly structured textbook covering core JS, async/await, browser DOM events, and modules with exercises.",
+      "tags": [
+        "javascript",
+        "dom",
+        "async",
+        "fundamentals",
+        "exercises"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mdn-js",
+      "name": "MDN Web Docs \u2014 JavaScript",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Canonical API documentation and browser compatibility tables for ECMAScript, Fetch, Web Animations, and Web APIs.",
+      "tags": [
+        "javascript",
+        "reference",
+        "web api",
+        "ecmascript"
+      ]
+    },
+    {
+      "id": "typescript-handbook",
+      "name": "TypeScript Official Handbook",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Clear explanations of type narrowing, generics, mapped types, and strict compiler configuration with a live playground.",
+      "tags": [
+        "typescript",
+        "generics",
+        "types",
+        "playground"
+      ],
+      "featured": true
+    },
+    {
+      "id": "total-typescript",
+      "name": "Total TypeScript",
+      "url": "https://www.totaltypescript.com/tutorials",
+      "discipline": "javascript-ts",
+      "pricing": "Freemium",
+      "level": "Intermediate",
+      "description": "Matt Pocock\u2019s practical exercises and concise tips for solving real-world TypeScript inference and React typing problems.",
+      "tags": [
+        "typescript",
+        "react",
+        "exercises",
+        "types"
+      ]
+    },
+    {
+      "id": "react-dev",
+      "name": "React Official Learn Guide",
+      "url": "https://react.dev/learn",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Interactive sandboxes teaching modern React state management, effects without pitfalls, and component composition.",
+      "tags": [
+        "react",
+        "components",
+        "hooks",
+        "javascript"
+      ]
+    },
+    {
+      "id": "astro-docs",
+      "name": "Astro Documentation & Tutorial",
+      "url": "https://docs.astro.build/en/tutorial/0-introduction/",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Hands-on guide to building zero-JS-by-default content sites, islands architecture, and static deployments.",
+      "tags": [
+        "astro",
+        "static site",
+        "islands",
+        "performance"
+      ]
+    },
+    {
+      "id": "freecodecamp",
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Project-based browser curriculum covering JavaScript algorithms, front-end libraries, data visualisation, and testing.",
+      "tags": [
+        "javascript",
+        "html",
+        "curriculum",
+        "projects",
+        "free"
+      ]
+    },
+    {
+      "id": "odin-project",
+      "name": "The Odin Project",
+      "url": "https://www.theodinproject.com",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Full-stack open-source curriculum emphasising real local tooling, Git discipline, and portfolio-grade builds.",
+      "tags": [
+        "full stack",
+        "javascript",
+        "git",
+        "projects"
+      ]
+    },
+    {
+      "id": "patterns-dev",
+      "name": "Patterns.dev",
+      "url": "https://www.patterns.dev",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Visual handbook of rendering, design, and performance patterns for JavaScript, React, and modern web apps.",
+      "tags": [
+        "patterns",
+        "architecture",
+        "performance",
+        "javascript"
+      ]
+    },
+    {
+      "id": "eloquent-js",
+      "name": "Eloquent JavaScript",
+      "url": "https://eloquentjavascript.net",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Marijn Haverbeke\u2019s classic free online book with runnable code blocks covering higher-order functions, Canvas, and Node.",
+      "tags": [
+        "javascript",
+        "book",
+        "programming",
+        "canvas"
+      ]
+    },
+    {
+      "id": "svelte-learn",
+      "name": "Svelte Interactive Tutorial",
+      "url": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Split-screen in-browser tutorial teaching reactive runes, transitions, and SvelteKit routing step by step.",
+      "tags": [
+        "svelte",
+        "reactive",
+        "frontend",
+        "interactive"
+      ]
+    },
+    {
+      "id": "vue-tutorial",
+      "name": "Vue.js Interactive Guide",
+      "url": "https://vuejs.org/tutorial/",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Live browser SFC playground stepping through the Composition API, computed state, and slots.",
+      "tags": [
+        "vue",
+        "javascript",
+        "composition api",
+        "frontend"
+      ]
+    },
+    {
+      "id": "2ality",
+      "name": "2ality \u2014 JavaScript & More",
+      "url": "https://2ality.com",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "Advanced",
+      "description": "Dr. Axel Rauschmayer\u2019s deep technical analyses of new ECMAScript proposals, TypeScript internals, and Node tooling.",
+      "tags": [
+        "ecmascript",
+        "javascript",
+        "typescript",
+        "advanced"
+      ]
+    },
+    {
+      "id": "web-dev-js",
+      "name": "web.dev \u2014 Learn JavaScript",
+      "url": "https://web.dev/learn/javascript",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Structured introduction to JS primitives, prototypes, closures, and collections written for clarity.",
+      "tags": [
+        "javascript",
+        "beginner",
+        "course",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "refactoring-ui",
+      "name": "Refactoring UI",
+      "url": "https://www.refactoringui.com",
+      "discipline": "web-design-ui",
+      "pricing": "Paid",
+      "level": "All levels",
+      "description": "Tactical visual-hierarchy, spacing, colour-scale, and component-polish playbook built specifically for developers.",
+      "tags": [
+        "ui design",
+        "hierarchy",
+        "spacing",
+        "visual design"
+      ],
+      "featured": true
+    },
+    {
+      "id": "nngroup",
+      "name": "Nielsen Norman Group Articles",
+      "url": "https://www.nngroup.com/articles/",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Research-backed UX usability studies covering navigation, forms, mobile ergonomics, and information architecture.",
+      "tags": [
+        "ux",
+        "usability",
+        "research",
+        "forms",
+        "navigation"
+      ],
+      "featured": true
+    },
+    {
+      "id": "figma-learn",
+      "name": "Figma Learn",
+      "url": "https://help.figma.com/hc/en-us/categories/360002051613",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Official guides to Auto Layout, component variants, variables/tokens, prototyping, and developer handoff.",
+      "tags": [
+        "figma",
+        "auto layout",
+        "prototyping",
+        "design tokens"
+      ]
+    },
+    {
+      "id": "laws-of-ux",
+      "name": "Laws of UX",
+      "url": "https://lawsofux.com",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Concise visual reference of psychological principles\u2014Fitts\u2019s Law, Hick\u2019s Law, Jakob\u2019s Law\u2014applied to interface design.",
+      "tags": [
+        "ux",
+        "psychology",
+        "principles",
+        "reference"
+      ]
+    },
+    {
+      "id": "inclusive-components",
+      "name": "Inclusive Components",
+      "url": "https://inclusive-components.design",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Heydon Pickering\u2019s deep pattern guides for accessible menus, cards, tabs, modals, and data tables.",
+      "tags": [
+        "accessibility",
+        "aria",
+        "components",
+        "html"
+      ]
+    },
+    {
+      "id": "a11y-project",
+      "name": "The A11Y Project",
+      "url": "https://www.a11yproject.com",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Community-maintained WCAG checklist, colour contrast explainers, and practical assistive-technology tutorials.",
+      "tags": [
+        "accessibility",
+        "wcag",
+        "checklist",
+        "contrast"
+      ]
+    },
+    {
+      "id": "animations-dev",
+      "name": "Emil Kowalski \u2014 UI Animation Notes",
+      "url": "https://emilkowal.ski/ui",
+      "discipline": "web-design-ui",
+      "pricing": "Freemium",
+      "level": "Intermediate",
+      "description": "Design-engineering breakdowns of easing curves, spring physics, interruptible drawers, and tactile micro-interactions.",
+      "tags": [
+        "animation",
+        "micro-interactions",
+        "easing",
+        "design engineering"
+      ],
+      "featured": true
+    },
+    {
+      "id": "design-systems-repo",
+      "name": "Design Systems Repo",
+      "url": "https://designsystemsrepo.com",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Curated gallery of real production design systems, component specs, and token documentation from leading teams.",
+      "tags": [
+        "design systems",
+        "tokens",
+        "components",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "practical-typography",
+      "name": "Butterick\u2019s Practical Typography",
+      "url": "https://practicaltypography.com",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Direct, opinionated rules on line length, leading, punctuation, hierarchy, and choosing readable typefaces.",
+      "tags": [
+        "typography",
+        "readability",
+        "web design",
+        "layout"
+      ]
+    },
+    {
+      "id": "growth-design",
+      "name": "Growth.Design Case Studies",
+      "url": "https://growth.design/case-studies",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Interactive comic-style teardowns showing onboarding, pricing, and checkout UX friction on real products.",
+      "tags": [
+        "ux",
+        "onboarding",
+        "conversion",
+        "case studies"
+      ]
+    },
+    {
+      "id": "codrops",
+      "name": "Codrops",
+      "url": "https://tympanus.net/codrops/",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "Advanced",
+      "description": "Creative front-end tutorials and experimental UI demos featuring WebGL, SVG filters, and kinetic layouts.",
+      "tags": [
+        "creative coding",
+        "webgl",
+        "animation",
+        "tutorials"
+      ]
+    },
+    {
+      "id": "baymard",
+      "name": "Baymard Institute Articles",
+      "url": "https://baymard.com/blog",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Large-scale usability benchmarks for e-commerce navigation, product pages, search UX, and checkout forms.",
+      "tags": [
+        "ecommerce",
+        "ux",
+        "search ux",
+        "checkout"
+      ]
+    },
+    {
+      "id": "smashing-ux",
+      "name": "Smashing Magazine \u2014 UX & Design",
+      "url": "https://www.smashingmagazine.com/category/ux-design/",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Long-form guides on design systems, accessibility audits, responsive tables, and user research workflows.",
+      "tags": [
+        "ux",
+        "design",
+        "editorial",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "anthropic-docs",
+      "name": "Anthropic Prompt Engineering Guide",
+      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Clear, empirical documentation on structured prompts, XML delimiters, tool use, evals, and agentic workflows.",
+      "tags": [
+        "ai",
+        "prompt engineering",
+        "claude",
+        "agents",
+        "mcp"
+      ],
+      "featured": true
+    },
+    {
+      "id": "google-ai-docs",
+      "name": "Google AI for Developers (Gemini)",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Tutorials on multimodal prompting, structured JSON outputs, function calling, and Search grounding with Gemini.",
+      "tags": [
+        "gemini",
+        "ai",
+        "multimodal",
+        "api",
+        "structured output"
+      ],
+      "featured": true
+    },
+    {
+      "id": "openai-cookbook",
+      "name": "OpenAI Cookbook",
+      "url": "https://cookbook.openai.com",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Runnable notebooks and engineering recipes covering embeddings, retrieval, eval harnesses, and structured extraction.",
+      "tags": [
+        "openai",
+        "rag",
+        "embeddings",
+        "notebooks",
+        "ai"
+      ]
+    },
+    {
+      "id": "huggingface-learn",
+      "name": "Hugging Face Learn",
+      "url": "https://huggingface.co/learn",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Free hands-on courses covering transformers, diffusion models, fine-tuning, and open-weight AI agents.",
+      "tags": [
+        "open source ai",
+        "transformers",
+        "fine-tuning",
+        "python"
+      ]
+    },
+    {
+      "id": "deeplearning-ai",
+      "name": "DeepLearning.AI Short Courses",
+      "url": "https://www.deeplearning.ai/short-courses/",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Focused 1\u20132 hour technical courses on agent evaluation, RAG pipelines, MCP servers, and AI coding workflows.",
+      "tags": [
+        "ai courses",
+        "agents",
+        "rag",
+        "llm"
+      ]
+    },
+    {
+      "id": "fast-ai",
+      "name": "fast.ai \u2014 Practical Deep Learning",
+      "url": "https://course.fast.ai",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Top-down, code-first machine learning course designed for working developers rather than pure theorists.",
+      "tags": [
+        "deep learning",
+        "pytorch",
+        "machine learning",
+        "free"
+      ]
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison\u2019s Weblog",
+      "url": "https://simonwillison.net",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Practical field notes, CLI tools, and grounded testing of LLM capabilities, prompt injection defences, and SQLite.",
+      "tags": [
+        "llm",
+        "ai engineering",
+        "cli",
+        "security",
+        "datasette"
+      ]
+    },
+    {
+      "id": "mcp-docs",
+      "name": "Model Context Protocol (MCP) Docs",
+      "url": "https://modelcontextprotocol.io/introduction",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Official specification and quickstarts for building MCP servers that connect AI assistants safely to local tools and APIs.",
+      "tags": [
+        "mcp",
+        "agents",
+        "tools",
+        "json-rpc",
+        "ai"
+      ]
+    },
+    {
+      "id": "vercel-ai-sdk",
+      "name": "Vercel AI SDK Documentation",
+      "url": "https://sdk.vercel.ai/docs",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "TypeScript guides for streaming responses, structured object generation, and provider-agnostic AI interfaces.",
+      "tags": [
+        "typescript",
+        "ai sdk",
+        "streaming",
+        "web apps"
+      ]
+    },
+    {
+      "id": "learnprompting",
+      "name": "Learn Prompting",
+      "url": "https://learnprompting.org",
+      "discipline": "ai-tools",
+      "pricing": "Freemium",
+      "level": "Beginner",
+      "description": "Accessible primer on few-shot prompting, chain-of-thought verification, and practical workplace AI workflows.",
+      "tags": [
+        "prompts",
+        "beginner",
+        "ai workflow",
+        "guide"
+      ]
+    },
+    {
+      "id": "ollama-docs",
+      "name": "Ollama Library & Guides",
+      "url": "https://ollama.com/library",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Documentation and model cards for running open-weight language and vision models privately on your own machine.",
+      "tags": [
+        "local ai",
+        "ollama",
+        "open weights",
+        "privacy"
+      ]
+    },
+    {
+      "id": "kaggle-learn",
+      "name": "Kaggle Learn",
+      "url": "https://www.kaggle.com/learn",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Bite-sized browser notebooks for Python, Pandas, SQL, and applied machine learning fundamentals.",
+      "tags": [
+        "python",
+        "data science",
+        "ml",
+        "notebooks"
+      ]
+    },
+    {
+      "id": "google-search-central",
+      "name": "Google Search Central Docs",
+      "url": "https://developers.google.com/search/docs",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Primary source of truth for crawling, indexing, sitemaps, canonicals, and currently supported structured data.",
+      "tags": [
+        "seo",
+        "google",
+        "schema",
+        "indexing",
+        "canonical"
+      ],
+      "featured": true
+    },
+    {
+      "id": "web-dev-vitals",
+      "name": "web.dev \u2014 Core Web Vitals",
+      "url": "https://web.dev/explore/learn-core-web-vitals",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Actionable engineering guides for diagnosing and fixing LCP, INP, and CLS using real CrUX field metrics.",
+      "tags": [
+        "core web vitals",
+        "lcp",
+        "inp",
+        "cls",
+        "performance"
+      ],
+      "featured": true
+    },
+    {
+      "id": "learning-seo",
+      "name": "LearningSEO.io",
+      "url": "https://learningseo.io",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Aleyda Solis\u2019s structured, vendor-neutral roadmap linking to the best free technical, content, and local SEO guides.",
+      "tags": [
+        "seo",
+        "roadmap",
+        "technical seo",
+        "local seo"
+      ]
+    },
+    {
+      "id": "schema-org",
+      "name": "Schema.org Reference",
+      "url": "https://schema.org",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Official vocabulary definitions for WebSite, Article, CollectionPage, LocalBusiness, and BreadcrumbList JSON-LD.",
+      "tags": [
+        "schema",
+        "json-ld",
+        "structured data",
+        "seo"
+      ]
+    },
+    {
+      "id": "ahrefs-blog",
+      "name": "Ahrefs SEO Guides",
+      "url": "https://ahrefs.com/blog/",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Data-driven walkthroughs of keyword research, internal linking, site migrations, and backlink auditing.",
+      "tags": [
+        "seo",
+        "keywords",
+        "backlinks",
+        "content"
+      ]
+    },
+    {
+      "id": "screaming-frog-guides",
+      "name": "Screaming Frog Technical Guides",
+      "url": "https://www.screamingfrog.co.uk/seo-spider/tutorials/",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Practical tutorials for auditing redirect chains, broken links, hreflang, XML sitemaps, and rendered JS DOMs.",
+      "tags": [
+        "technical seo",
+        "crawling",
+        "redirects",
+        "audit"
+      ]
+    },
+    {
+      "id": "debugbear-blog",
+      "name": "DebugBear Web Performance Blog",
+      "url": "https://www.debugbear.com/blog",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Deep waterfall analyses showing how preload hints, font loading, and script hydration affect real user speed.",
+      "tags": [
+        "performance",
+        "lcp",
+        "inp",
+        "waterfalls"
+      ]
+    },
+    {
+      "id": "simo-ahava",
+      "name": "Simo Ahava \u2014 Analytics & Tagging",
+      "url": "https://www.simoahava.com",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "Advanced",
+      "description": "Technical guides on GA4 measurement, server-side Tag Manager, consent mode, and clean event schemas.",
+      "tags": [
+        "ga4",
+        "gtm",
+        "analytics",
+        "tracking"
+      ]
+    },
+    {
+      "id": "measure-school",
+      "name": "MeasureSchool Tutorials",
+      "url": "https://measureschool.com/blog/",
+      "discipline": "seo-performance",
+      "pricing": "Freemium",
+      "level": "Beginner",
+      "description": "Step-by-step walkthroughs for configuring GA4 events, Looker Studio dashboards, and Search Console reporting.",
+      "tags": [
+        "ga4",
+        "gsc",
+        "analytics",
+        "dashboards"
+      ]
+    },
+    {
+      "id": "cloudflare-learning",
+      "name": "Cloudflare Learning Center",
+      "url": "https://www.cloudflare.com/learning/",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Clear visual explainers on DNS, TLS/HTTPS, HTTP/3, edge caching, and CDN architecture.",
+      "tags": [
+        "cdn",
+        "dns",
+        "https",
+        "caching",
+        "performance"
+      ]
+    },
+    {
+      "id": "whitespark-local",
+      "name": "Whitespark Local SEO Resources",
+      "url": "https://whitespark.ca/blog/",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Evidence-based guidance on Google Business Profiles, local pack ranking factors, and citation hygiene.",
+      "tags": [
+        "local seo",
+        "gbp",
+        "maps",
+        "citations"
+      ]
+    },
+    {
+      "id": "css-wizardry",
+      "name": "CSS Wizardry \u2014 Web Performance",
+      "url": "https://csswizardry.com/archive/",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "Advanced",
+      "description": "Harry Roberts\u2019s forensic articles on head-tag ordering, cache-control headers, and sub-second page delivery.",
+      "tags": [
+        "performance",
+        "ttfb",
+        "caching",
+        "core web vitals"
+      ]
+    },
+    {
+      "id": "adobe-ps-learn",
+      "name": "Adobe Photoshop Learn & Support",
+      "url": "https://helpx.adobe.com/photoshop/tutorials.html",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Official project files and guided walkthroughs covering Curves, colour enhancement, selections, and non-destructive editing.",
+      "tags": [
+        "photoshop",
+        "colour enhancement",
+        "curves",
+        "masking",
+        "adobe"
+      ],
+      "featured": true
+    },
+    {
+      "id": "piximperfect",
+      "name": "PiXimperfect",
+      "url": "https://www.piximperfect.com",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Unmesh Dinda\u2019s clear, technique-first Photoshop tutorials on colour grading, skin retouching, blending modes, and masking.",
+      "tags": [
+        "photoshop",
+        "colour grading",
+        "retouching",
+        "compositing"
+      ],
+      "featured": true
+    },
+    {
+      "id": "phlearn",
+      "name": "PHLEARN Photoshop Tutorials",
+      "url": "https://phlearn.com/free-tutorials/",
+      "discipline": "photoshop-photo",
+      "pricing": "Freemium",
+      "level": "All levels",
+      "description": "Studio-shot photography and Photoshop workflows for colour matching, frequency separation, and commercial lighting.",
+      "tags": [
+        "photoshop",
+        "photography",
+        "retouching",
+        "colour"
+      ]
+    },
+    {
+      "id": "photoshop-essentials",
+      "name": "Photoshop Essentials",
+      "url": "https://www.photoshopessentials.com",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Long-standing step-by-step illustrated guides for layers, adjustment layers, colour correction, and saving web files.",
+      "tags": [
+        "photoshop",
+        "beginner",
+        "save files",
+        "layers",
+        "colour"
+      ]
+    },
+    {
+      "id": "tutsplus-design",
+      "name": "Envato Tuts+ Design & Illustration",
+      "url": "https://design.tutsplus.com",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Thousands of classic, illustrated Photoshop and graphic design tutorials covering photo effects, posters, and print prep.",
+      "tags": [
+        "photoshop",
+        "graphic design",
+        "photo effects",
+        "tutsplus"
+      ]
+    },
+    {
+      "id": "psd-vault",
+      "name": "PSD Vault",
+      "url": "https://www.psdvault.com",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Creative photo manipulation, lighting adjustments, and textured typographic composition walkthroughs.",
+      "tags": [
+        "photoshop",
+        "compositing",
+        "effects",
+        "manipulation"
+      ]
+    },
+    {
+      "id": "spoon-graphics",
+      "name": "Spoon Graphics",
+      "url": "https://blog.spoongraphics.co.uk/category/tutorials",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Chris Spooner\u2019s illustrated Photoshop and Illustrator tutorials\u2014one of the original Web 2.0 tutorial publishers still going strong.",
+      "tags": [
+        "photoshop",
+        "illustrator",
+        "print",
+        "textures",
+        "retro"
+      ]
+    },
+    {
+      "id": "cambridge-in-colour",
+      "name": "Cambridge in Colour",
+      "url": "https://www.cambridgeincolour.com/tutorials.htm",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Rigorous visual explainers on colour spaces (sRGB, Display P3), histograms, sharpening, and bit depth.",
+      "tags": [
+        "colour management",
+        "histograms",
+        "photography",
+        "srgb"
+      ]
+    },
+    {
+      "id": "affinity-learn",
+      "name": "Affinity Photo Official Tutorials",
+      "url": "https://affinity.serif.com/en-gb/learn/photo/desktop/",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Subscription-free photo editing walkthroughs covering live filters, RAW development, and colour grading.",
+      "tags": [
+        "affinity photo",
+        "raw",
+        "photo editing",
+        "colour"
+      ]
+    },
+    {
+      "id": "gimp-tutorials",
+      "name": "GIMP Official Tutorials",
+      "url": "https://www.gimp.org/tutorials/",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Open-source image editing guides covering colour curves, batch exporting, and clean web asset compression.",
+      "tags": [
+        "gimp",
+        "open source",
+        "save files",
+        "photo editing"
+      ]
+    },
+    {
+      "id": "squoosh-webdev",
+      "name": "web.dev \u2014 Image Optimisation Guide",
+      "url": "https://web.dev/articles/choose-the-right-image-format",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Practical breakdown of AVIF, WebP, PNG, and SVG compression trade-offs when saving files for fast websites.",
+      "tags": [
+        "save files",
+        "avif",
+        "webp",
+        "image optimisation",
+        "compression"
+      ]
+    },
+    {
+      "id": "adobe-ai-learn",
+      "name": "Adobe Illustrator Learn & Support",
+      "url": "https://helpx.adobe.com/illustrator/tutorials.html",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Official Illustrator exercises on Bezier curves, Pathfinder, Shape Builder, and clean SVG export.",
+      "tags": [
+        "illustrator",
+        "vector",
+        "pen tool",
+        "svg"
+      ]
+    },
+    {
+      "id": "svg-tutorial",
+      "name": "SVG-Tutorial.com",
+      "url": "https://svg-tutorial.com",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Interactive code-and-canvas lessons teaching hand-crafted SVG paths, viewBox math, gradients, and animations.",
+      "tags": [
+        "svg",
+        "vector",
+        "paths",
+        "web graphics"
+      ],
+      "featured": true
+    },
+    {
+      "id": "bezier-method",
+      "name": "The B\u00e9zier Game",
+      "url": "https://bezier.method.ac",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Focused browser trainer that teaches clean pen-tool anchor placement in fewer nodes.",
+      "tags": [
+        "pen tool",
+        "bezier",
+        "vector",
+        "interactive"
+      ]
+    },
+    {
+      "id": "google-fonts-knowledge",
+      "name": "Google Fonts Knowledge",
+      "url": "https://fonts.google.com/knowledge",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Illustrated glossary and editorial lessons on variable fonts, optical sizing, pairing, and web font performance.",
+      "tags": [
+        "typography",
+        "variable fonts",
+        "font pairing",
+        "readability"
+      ]
+    },
+    {
+      "id": "typewolf",
+      "name": "Typewolf Guides & Resources",
+      "url": "https://www.typewolf.com/guides",
+      "discipline": "illustrator-vector",
+      "pricing": "Freemium",
+      "level": "All levels",
+      "description": "Real-world web typography showcases, foundry guides, and practical typeface-pairing references.",
+      "tags": [
+        "typography",
+        "fonts",
+        "pairing",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "just-creative",
+      "name": "Just Creative \u2014 Branding & Logo Guides",
+      "url": "https://justcreative.com",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Jacob Cass\u2019s brand-identity and logo design guides\u2014an original web design authority that linked to TutSearch in its early years.",
+      "tags": [
+        "branding",
+        "logo design",
+        "graphic design",
+        "illustrator"
+      ]
+    },
+    {
+      "id": "inkscape-learn",
+      "name": "Inkscape Official Tutorials",
+      "url": "https://inkscape.org/learn/tutorials/",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Open-source vector design tutorials covering node editing, tracing bitmaps, and clean SVG output.",
+      "tags": [
+        "inkscape",
+        "svg",
+        "open source",
+        "vector"
+      ]
+    },
+    {
+      "id": "vectorguru",
+      "name": "Vectornator / Linearity Academy",
+      "url": "https://www.linearity.io/academy/",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Step-by-step vector illustration, icon grid, and flat-shading lessons for Mac and iPad designers.",
+      "tags": [
+        "vector",
+        "illustration",
+        "icons",
+        "grids"
+      ]
+    },
+    {
+      "id": "icon-handbook",
+      "name": "Streamline & Optical Icon Guides",
+      "url": "https://www.streamlinehq.com/blog",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Practical articles on pixel-snapping 16px/24px icon grids, consistent stroke weights, and optical alignment.",
+      "tags": [
+        "icons",
+        "svg",
+        "optical alignment",
+        "ui"
+      ]
+    },
+    {
+      "id": "sara-soueidan-svg",
+      "name": "Sara Soueidan \u2014 SVG & Accessibility",
+      "url": "https://www.sarasoueidan.com/blog/",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "Advanced",
+      "description": "Deep technical articles on SVG coordinate systems, responsive viewBoxes, SVG filters, and accessible iconography.",
+      "tags": [
+        "svg",
+        "accessibility",
+        "filters",
+        "frontend"
+      ]
+    },
+    {
+      "id": "ilovetypography",
+      "name": "I Love Typography",
+      "url": "https://ilovetypography.com",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Type design history, letterform anatomy, kerning craft, and foundry interviews for graphic designers.",
+      "tags": [
+        "typography",
+        "kerning",
+        "letterforms",
+        "editorial"
+      ]
+    },
+    {
+      "id": "adobe-premiere-learn",
+      "name": "Adobe Premiere Pro Learn & Support",
+      "url": "https://helpx.adobe.com/premiere-pro/tutorials.html",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Official Premiere Pro guides for Lumetri colour, keyframed special effects, adjustment layers, and clean H.264/H.265 exports.",
+      "tags": [
+        "premiere pro",
+        "adobe premiere",
+        "special effects",
+        "video editing",
+        "lumetri"
+      ],
+      "featured": true
+    },
+    {
+      "id": "davinci-training",
+      "name": "Blackmagic DaVinci Resolve Training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Free official textbooks, project footage, and video lessons covering editing, Fusion VFX, Fairlight audio, and node grading.",
+      "tags": [
+        "davinci resolve",
+        "colour grading",
+        "vfx",
+        "video editing"
+      ],
+      "featured": true
+    },
+    {
+      "id": "videocopilot",
+      "name": "Video Copilot Tutorials",
+      "url": "https://www.videocopilot.net/tutorials/",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Andrew Kramer\u2019s iconic After Effects compositing, tracking, and visual effects tutorials.",
+      "tags": [
+        "after effects",
+        "vfx",
+        "special effects",
+        "compositing"
+      ]
+    },
+    {
+      "id": "school-of-motion",
+      "name": "School of Motion Articles & Tutorials",
+      "url": "https://www.schoolofmotion.com/tutorials",
+      "discipline": "video-motion",
+      "pricing": "Freemium",
+      "level": "All levels",
+      "description": "Graph-editor easing, kinetic typography, After Effects expressions, and Cinema 4D fundamentals.",
+      "tags": [
+        "motion design",
+        "after effects",
+        "easing",
+        "typography"
+      ]
+    },
+    {
+      "id": "blender-fundamentals",
+      "name": "Blender Official Studio & Tutorials",
+      "url": "https://www.blender.org/support/tutorials/",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Open-source 3D modelling, Cycles lighting, geometry nodes, and motion graphics training.",
+      "tags": [
+        "blender",
+        "3d",
+        "cycles",
+        "animation",
+        "open source"
+      ]
+    },
+    {
+      "id": "remotion-docs",
+      "name": "Remotion Documentation",
+      "url": "https://www.remotion.dev/docs/",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Build programmatic videos, kinetic captions, and data-driven motion graphics directly in React and TypeScript.",
+      "tags": [
+        "remotion",
+        "react",
+        "programmatic video",
+        "captions"
+      ]
+    },
+    {
+      "id": "cinecom",
+      "name": "Cinecom.net Video Effects",
+      "url": "https://www.cinecom.net/premiere-pro-tutorials/",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Creative Premiere Pro transitions, masking effects, and practical filmmaking techniques explained clearly.",
+      "tags": [
+        "premiere pro",
+        "special effects",
+        "transitions",
+        "filmmaking"
+      ]
+    },
+    {
+      "id": "frameio-insider",
+      "name": "Frame.io Insider",
+      "url": "https://blog.frame.io",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Deep post-production guides covering codecs, proxy workflows, audio loudness (-14 LUFS), and colour pipelines.",
+      "tags": [
+        "post production",
+        "codecs",
+        "audio",
+        "workflow"
+      ]
+    },
+    {
+      "id": "ben-marriott",
+      "name": "Ben Marriott Motion Tutorials",
+      "url": "https://www.benmarriott.com",
+      "discipline": "video-motion",
+      "pricing": "Freemium",
+      "level": "Intermediate",
+      "description": "Frame-by-frame motion principles, textured 2D animation, and clean After Effects workflows.",
+      "tags": [
+        "motion graphics",
+        "after effects",
+        "2d animation",
+        "principles"
+      ]
+    },
+    {
+      "id": "threejs-journey",
+      "name": "Three.js Official Docs & Examples",
+      "url": "https://threejs.org/docs/",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Interactive WebGL and WebGPU 3D graphics documentation, shaders, lighting, and hundreds of inspectable demos.",
+      "tags": [
+        "threejs",
+        "webgl",
+        "3d",
+        "shaders"
+      ]
+    },
+    {
+      "id": "ffmpeg-wiki",
+      "name": "FFmpeg Official Wiki & Guides",
+      "url": "https://trac.ffmpeg.org/wiki",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Exact command-line recipes for H.264/AV1 encoding, loudness normalisation, scaling, and lossless trimming.",
+      "tags": [
+        "ffmpeg",
+        "encoding",
+        "video",
+        "audio",
+        "cli"
+      ]
+    },
+    {
+      "id": "cloudflare-docs",
+      "name": "Cloudflare Developers Docs",
+      "url": "https://developers.cloudflare.com",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Guides for Cloudflare Pages, Workers, D1 SQLite, R2 object storage, and edge redirect middleware.",
+      "tags": [
+        "cloudflare",
+        "pages",
+        "workers",
+        "edge",
+        "hosting"
+      ],
+      "featured": true
+    },
+    {
+      "id": "git-scm-book",
+      "name": "Pro Git Book (Official)",
+      "url": "https://git-scm.com/book/en/v2",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Free full reference for branching, rebasing, worktrees, bisect debugging, and clean team Git workflows.",
+      "tags": [
+        "git",
+        "version control",
+        "rebase",
+        "worktrees"
+      ]
+    },
+    {
+      "id": "learngitbranching",
+      "name": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Visual sandbox that lets you practice commits, merges, cherry-picks, and interactive rebases safely.",
+      "tags": [
+        "git",
+        "interactive",
+        "branching",
+        "beginner"
+      ]
+    },
+    {
+      "id": "postgres-tutorial",
+      "name": "PostgreSQL Tutorial",
+      "url": "https://www.postgresqltutorial.com",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Practical SQL lessons covering joins, window functions, JSONB indexing, and query optimisation.",
+      "tags": [
+        "sql",
+        "postgresql",
+        "database",
+        "indexes"
+      ]
+    },
+    {
+      "id": "sqlite-docs",
+      "name": "SQLite Official Documentation",
+      "url": "https://www.sqlite.org/docs.html",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Clear technical documentation on WAL mode, FTS5 full-text search, and single-file relational databases.",
+      "tags": [
+        "sqlite",
+        "sql",
+        "fts5",
+        "database"
+      ]
+    },
+    {
+      "id": "python-docs",
+      "name": "Python Official Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Clean introduction to Python 3 data structures, virtual environments, typing, and the standard library.",
+      "tags": [
+        "python",
+        "backend",
+        "scripting",
+        "fundamentals"
+      ]
+    },
+    {
+      "id": "digitalocean-tutorials",
+      "name": "DigitalOcean Community Tutorials",
+      "url": "https://www.digitalocean.com/community/tutorials",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Tested Linux server guides covering Nginx, SSH hardening, Docker, systemd services, and SSL automation.",
+      "tags": [
+        "linux",
+        "ubuntu",
+        "nginx",
+        "docker",
+        "devops"
+      ]
+    },
+    {
+      "id": "owasp-cheatsheets",
+      "name": "OWASP Cheat Sheet Series",
+      "url": "https://cheatsheetseries.owasp.org",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Concise security checklists for CSP headers, authentication, CSRF protection, and API rate limiting.",
+      "tags": [
+        "security",
+        "owasp",
+        "csp",
+        "headers",
+        "api"
+      ]
+    },
+    {
+      "id": "docker-docs",
+      "name": "Docker Getting Started",
+      "url": "https://docs.docker.com/get-started/",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "Beginner",
+      "description": "Step-by-step containerisation tutorials covering multi-stage Dockerfiles, Compose, and reproducible builds.",
+      "tags": [
+        "docker",
+        "containers",
+        "devops",
+        "deployment"
+      ]
+    },
+    {
+      "id": "http-mdn",
+      "name": "MDN \u2014 HTTP & Status Codes",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Reference guides on 301/308 redirects, Cache-Control directives, CORS headers, and content negotiation.",
+      "tags": [
+        "http",
+        "redirects",
+        "caching",
+        "cors",
+        "headers"
+      ]
+    },
+    {
+      "id": "scroll-driven-animations",
+      "name": "Scroll-Driven Animations Demos",
+      "url": "https://scroll-driven-animations.style",
+      "discipline": "css-layout",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Bramus Van Damme\u2019s interactive visual demos and spec breakdowns for native CSS animation-timeline and view().",
+      "tags": [
+        "css",
+        "scroll animation",
+        "animation-timeline",
+        "motion"
+      ],
+      "featured": true
+    },
+    {
+      "id": "motion-dev",
+      "name": "Motion.dev Documentation",
+      "url": "https://motion.dev/docs",
+      "discipline": "web-design-ui",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Guides for spring physics, layout projection, gestures, and hardware-accelerated Web Animations API choreography.",
+      "tags": [
+        "animation",
+        "motion",
+        "springs",
+        "javascript",
+        "3d"
+      ],
+      "featured": true
+    },
+    {
+      "id": "threejs-fundamentals-org",
+      "name": "Three.js Manual & Fundamentals",
+      "url": "https://threejs.org/manual/",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Step-by-step live WebGL/Three.js lessons covering scene graphs, PBR materials, cameras, lighting, and shadow optimization.",
+      "tags": [
+        "threejs",
+        "3d",
+        "webgl",
+        "materials",
+        "lighting"
+      ],
+      "featured": true
+    },
+    {
+      "id": "webgpu-fundamentals",
+      "name": "WebGPU Fundamentals",
+      "url": "https://webgpufundamentals.org",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Advanced",
+      "description": "Hands-on WGSL shader and compute-pipeline tutorials explaining next-generation 3D graphics in modern browsers.",
+      "tags": [
+        "webgpu",
+        "3d",
+        "shaders",
+        "wgsl",
+        "graphics"
+      ]
+    },
+    {
+      "id": "book-of-shaders",
+      "name": "The Book of Shaders",
+      "url": "https://thebookofshaders.com",
+      "discipline": "video-motion",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Interactive live-editable GLSL fragment shader chapters covering procedural noise, colour gradients, and generative art.",
+      "tags": [
+        "shaders",
+        "glsl",
+        "3d",
+        "creative coding",
+        "webgl"
+      ]
+    },
+    {
+      "id": "astro-tips",
+      "name": "Astro Tips & Recipes",
+      "url": "https://docs.astro.build/en/recipes/",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Official bite-sized recipes for Astro View Transitions, Cloudflare adapters, RSS feeds, MDX, and custom sitemaps.",
+      "tags": [
+        "astro",
+        "view transitions",
+        "static site",
+        "recipes"
+      ]
+    },
+    {
+      "id": "effect-ts-docs",
+      "name": "TypeScript Playground Examples",
+      "url": "https://www.typescriptlang.org/play",
+      "discipline": "javascript-ts",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Interactive compiler sandbox with curated example programs demonstrating strict narrowing, utility types, and decorators.",
+      "tags": [
+        "typescript",
+        "sandbox",
+        "compiler",
+        "types"
+      ]
+    },
+    {
+      "id": "anthropic-cookbook",
+      "name": "Anthropic Cookbook",
+      "url": "https://github.com/anthropics/anthropic-cookbook",
+      "discipline": "ai-tools",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Production-tested code recipes for tool use, citation grounding, PDF/vision analysis, and automated evaluation suites.",
+      "tags": [
+        "claude",
+        "ai",
+        "cookbook",
+        "tool use",
+        "evals"
+      ]
+    },
+    {
+      "id": "google-search-status",
+      "name": "Google Search Central Blog",
+      "url": "https://developers.google.com/search/blog",
+      "discipline": "seo-performance",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Official announcements on core updates, structured data retirements, AI Overviews crawling, and Search Console changes.",
+      "tags": [
+        "seo",
+        "google",
+        "updates",
+        "schema",
+        "search console"
+      ]
+    },
+    {
+      "id": "affinity-designer-learn",
+      "name": "Affinity Designer Official Tutorials",
+      "url": "https://affinity.serif.com/en-gb/learn/designer/desktop/",
+      "discipline": "illustrator-vector",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Vector pen-tool craft, isometric 3D grids, artboards, and clean SVG/PDF export walkthroughs without subscriptions.",
+      "tags": [
+        "affinity designer",
+        "vector",
+        "isometric",
+        "svg"
+      ]
+    },
+    {
+      "id": "darktable-docs",
+      "name": "darktable User Manual & Colour Workflow",
+      "url": "https://docs.darktable.org/usermanual/stable/en/",
+      "discipline": "photoshop-photo",
+      "pricing": "Free",
+      "level": "Intermediate",
+      "description": "Scene-referred RAW colour management, filmic RGB tone mapping, and non-destructive photo enhancement tutorials.",
+      "tags": [
+        "raw",
+        "colour enhancement",
+        "open source",
+        "photography"
+      ]
+    },
+    {
+      "id": "cloudflare-templates",
+      "name": "Cloudflare Workers & Pages Templates",
+      "url": "https://developers.cloudflare.com/pages/framework-guides/",
+      "discipline": "backend-devops",
+      "pricing": "Free",
+      "level": "All levels",
+      "description": "Framework deployment blueprints for Astro, Next.js, Hono, D1 databases, and edge middleware redirects.",
+      "tags": [
+        "cloudflare",
+        "pages",
+        "workers",
+        "astro",
+        "deployment"
+      ]
+    }
+  ]
+}
