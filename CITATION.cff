@@ -2,8 +2,9 @@ cff-version: 1.2.0
 message: "If you use the TutSearch Open Tutorial Directory dataset or reference its 2026 benchmarks, please cite it using the metadata below."
 title: "TutSearch Open Tutorial Directory: 120 Vetted Web Design, Coding, 3D, AI & Creative Tutorial Publishers (2026)"
 type: dataset
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-29"
+doi: "10.6084/m9.figshare.35510917.v1"
 license: MIT
 authors:
   - family-names: "Razm"
@@ -12,18 +13,20 @@ authors:
     email: "outreach@tutsearch.net"
 url: "https://tutsearch.net/"
 repository-code: "https://github.com/RezaRazm/tutsearch-directory"
-abstract: "Machine-readable MIT-licensed JSON and Markdown dataset indexing 120 actively maintained tutorial publishers across 9 web design, CSS, JavaScript, AI, SEO, and 3D disciplines, paired with metadata for 3 zero-login browser tools (CSS Flexbox & Grid Playground, WCAG 2.2 Colour Contrast & OKLCH Checker, and Google SERP & 2026 Schema Previewer) and verified 2026 web standards baselines."
+abstract: "Machine-readable MIT-licensed JSON and Markdown dataset indexing 120 actively maintained tutorial publishers across 9 web design, CSS, JavaScript, AI, SEO, and 3D disciplines, paired with metadata for TutSearch's free zero-login browser tools (WCAG 2.2 Colour Contrast & OKLCH Checker and Google SERP & 2026 Schema Previewer) and verified 2026 web standards baselines."
 keywords:
   - "web development"
   - "web accessibility"
   - "WCAG 2.2"
   - "CSS Grid"
-  - "Flexbox"
   - "OKLCH"
   - "structured data"
   - "developer tutorials"
   - "open dataset"
 identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.35510917.v1"
+    description: "Archived Figshare open dataset DOI"
   - type: url
     value: "https://tutsearch.net/"
     description: "TutSearch curated tutorial search engine homepage"
@@ -34,8 +37,8 @@ identifiers:
     value: "https://tutsearch.net/tools/contrast-checker"
     description: "TutSearch WCAG 2.2 Colour Contrast & OKLCH Checker"
   - type: url
-    value: "https://tutsearch.net/tools/flexbox-grid"
-    description: "TutSearch CSS Flexbox & Grid Playground"
-  - type: url
     value: "https://tutsearch.net/tools/meta-schema-preview"
     description: "TutSearch Google SERP & 2026 Schema Previewer"
+  - type: url
+    value: "https://www.libhunt.com/r/tutsearch-directory"
+    description: "TutSearch Directory open-source index listing on LibHunt"

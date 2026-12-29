@@ -5,7 +5,9 @@ Open-source JSON and Markdown mirror of the curated developer, design, 3D, AI, S
 - **Live instant search:** [TutSearch](https://tutsearch.net/)
 - **Full interactive directory:** [TutSearch 120 Best Tutorial Sites](https://tutsearch.net/list-of-tutorial-sites)
 - **Original 2026 field guides:** [TutSearch Guides](https://tutsearch.net/guides)
-- **Free browser micro-tools:** [CSS Flexbox & Grid Playground](https://tutsearch.net/tools/flexbox-grid) · [WCAG 2.2 Contrast & OKLCH Checker](https://tutsearch.net/tools/contrast-checker) · [SERP & 2026 Schema Previewer](https://tutsearch.net/tools/meta-schema-preview)
+- **Free browser micro-tools:** [WCAG 2.2 Contrast & OKLCH Checker](https://tutsearch.net/tools/contrast-checker) · [SERP & 2026 Schema Previewer](https://tutsearch.net/tools/meta-schema-preview)
+- **Archived DOI dataset (Springer Nature Figshare):** [10.6084/m9.figshare.35510917.v1](https://doi.org/10.6084/m9.figshare.35510917.v1) ([Figshare record](https://figshare.com/articles/dataset/TutSearch_Curated_Web_Development_Accessibility_and_Technical_SEO_Tutorial_Directory_2026_Open_Dataset_/35510917))
+- **Open-source index (LibHunt):** [TutSearch Directory on LibHunt](https://www.libhunt.com/r/tutsearch-directory)
 
 ## Why this dataset exists
 
@@ -14,7 +16,7 @@ Originally launched in 2008 as `tutsearch:: Tutorial Search` and rebuilt from sc
 ## Dataset Files & Validation
 
 - [`sites.json`](./sites.json) — 120 vetted tutorial publishers across 9 disciplines (HTTPS-verified, pricing, skill level, tags).
-- [`tools.json`](./tools.json) — Metadata for TutSearch's 3 free zero-login browser tools ([Flexbox & Grid Playground](https://tutsearch.net/tools/flexbox-grid), [WCAG 2.2 Contrast & OKLCH Checker](https://tutsearch.net/tools/contrast-checker), [SERP & 2026 Schema Previewer](https://tutsearch.net/tools/meta-schema-preview)).
+- [`tools.json`](./tools.json) — Metadata for TutSearch's free zero-login browser tools including [WCAG 2.2 Contrast & OKLCH Checker](https://tutsearch.net/tools/contrast-checker) and [SERP & 2026 Schema Previewer](https://tutsearch.net/tools/meta-schema-preview).
 - [`benchmarks-2026.json`](./benchmarks-2026.json) — Structured 2026 Core Web Vitals, Schema.org, Evergreen CSS, and WCAG 2.2 reference baselines.
 - [`scripts/validate.mjs`](./scripts/validate.mjs) — Zero-dependency Node validator (`node scripts/validate.mjs`) for checking Pull Requests.
 
