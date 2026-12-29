@@ -11,6 +11,13 @@ Open-source JSON and Markdown mirror of the curated developer, design, 3D, AI, S
 
 Originally launched in 2008 as `tutsearch:: Tutorial Search` and rebuilt from scratch in December 2026, TutSearch filters out SEO content farms and indexes active, high-signal publishers with working examples. This repository publishes `sites.json` under the MIT license so learners, educators, and tool builders can inspect the dataset or open a Pull Request to suggest an actively maintained tutorial publisher.
 
+## Dataset Files & Validation
+
+- [`sites.json`](./sites.json) — 120 vetted tutorial publishers across 9 disciplines (HTTPS-verified, pricing, skill level, tags).
+- [`tools.json`](./tools.json) — Metadata for TutSearch's 3 free zero-login browser tools ([Flexbox & Grid Playground](https://tutsearch.net/tools/flexbox-grid), [WCAG 2.2 Contrast & OKLCH Checker](https://tutsearch.net/tools/contrast-checker), [SERP & 2026 Schema Previewer](https://tutsearch.net/tools/meta-schema-preview)).
+- [`benchmarks-2026.json`](./benchmarks-2026.json) — Structured 2026 Core Web Vitals, Schema.org, Evergreen CSS, and WCAG 2.2 reference baselines.
+- [`scripts/validate.mjs`](./scripts/validate.mjs) — Zero-dependency Node validator (`node scripts/validate.mjs`) for checking Pull Requests.
+
 ## Editorial Standards
 
 - Actively maintained documentation, courses, or reference tutorials with real examples.

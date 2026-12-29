@@ -1,0 +1,49 @@
+{
+  "source": "https://tutsearch.net/tools",
+  "updated": "2026-12-29",
+  "license": "Free zero-login browser utilities",
+  "tools": [
+    {
+      "slug": "flexbox-grid",
+      "name": "CSS Flexbox & Grid Playground",
+      "url": "https://tutsearch.net/tools/flexbox-grid",
+      "category": "CSS & Layout",
+      "summary": "Toggle between Flexbox and CSS Grid (including intrinsic auto-fit minmax() tracks), adjust alignment and gaps live, and copy clean CSS.",
+      "tags": [
+        "css",
+        "flexbox",
+        "grid",
+        "layout",
+        "generator"
+      ]
+    },
+    {
+      "slug": "contrast-checker",
+      "name": "WCAG 2.2 Colour Contrast & OKLCH Checker",
+      "url": "https://tutsearch.net/tools/contrast-checker",
+      "category": "Accessibility & Design",
+      "summary": "Verify WCAG 2.2 AA and AAA contrast ratios for normal text, large headings, and UI controls with live sRGB-to-OKLCH CSS token conversion.",
+      "tags": [
+        "accessibility",
+        "wcag",
+        "contrast",
+        "oklch",
+        "color"
+      ]
+    },
+    {
+      "slug": "meta-schema-preview",
+      "name": "Google SERP & 2026 Schema Previewer",
+      "url": "https://tutsearch.net/tools/meta-schema-preview",
+      "category": "Technical SEO",
+      "summary": "Preview Google title/meta truncation live and generate valid 2026 WebSite (SearchAction), Article, or LocalBusiness JSON-LD.",
+      "tags": [
+        "seo",
+        "json-ld",
+        "schema",
+        "serp",
+        "metadata"
+      ]
+    }
+  ]
+}

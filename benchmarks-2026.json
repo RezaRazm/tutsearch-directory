@@ -1,0 +1,30 @@
+{
+  "source": "https://tutsearch.net/",
+  "updated": "2026-12-29",
+  "standards": [
+    {
+      "id": "cwv-2026",
+      "label": "Core Web Vitals (2026)",
+      "target": "LCP < 2.5s, INP < 200ms (replaced FID), CLS < 0.1",
+      "guide": "https://tutsearch.net/guides/core-web-vitals-inp-lcp"
+    },
+    {
+      "id": "schema-2026",
+      "label": "Structured Data (2026)",
+      "target": "Active: WebSite+SearchAction, CollectionPage, ItemList, Article, BreadcrumbList, LocalBusiness. Retired: FAQPage (May 2026), HowTo (Sep 2023).",
+      "guide": "https://tutsearch.net/guides/2026-schema-markup-playbook"
+    },
+    {
+      "id": "css-baseline-2026",
+      "label": "Evergreen CSS Baseline",
+      "target": "oklch(), color-mix(), subgrid, @container, :has(), native nesting, @starting-style, text-wrap: balance, svh/dvh",
+      "guide": "https://tutsearch.net/guides/oklch-colour-systems-web"
+    },
+    {
+      "id": "wcag-2-2",
+      "label": "WCAG 2.2 Floor",
+      "target": "Body text >= 4.5:1, Large text & UI >= 3.0:1, Touch targets >= 24x24px (44x44px recommended)",
+      "guide": "https://tutsearch.net/tools/contrast-checker"
+    }
+  ]
+}
