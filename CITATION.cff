@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use the TutSearch Open Tutorial Directory dataset or reference its 2026 benchmarks, please cite it using the metadata below."
 title: "TutSearch Open Tutorial Directory: 120 Vetted Web Design, Coding, 3D, AI & Creative Tutorial Publishers (2026)"
 type: dataset
-version: "1.1.1"
+version: "1.1.2"
 date-released: "2026-12-29"
 doi: "10.6084/m9.figshare.35510917.v1"
 license: MIT
@@ -42,3 +42,6 @@ identifiers:
   - type: url
     value: "https://www.libhunt.com/r/tutsearch-directory"
     description: "TutSearch Directory open-source index listing on LibHunt"
+  - type: url
+    value: "https://public.tableau.com/app/profile/tutsearch.directory/viz/TutSearch2026CuratedWeb-DevSEOTutorialDirectory/Sheet1"
+    description: "Interactive 9-discipline curated tutorial directory chart on Tableau Public"
