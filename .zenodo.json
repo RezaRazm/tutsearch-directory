@@ -1,0 +1,51 @@
+{
+  "title": "TutSearch Open Tutorial Directory: 120 Vetted Web Design, Coding, 3D, AI & Creative Tutorial Publishers (2026)",
+  "description": "Machine-readable MIT-licensed JSON and Markdown dataset indexing 120 actively maintained tutorial publishers across 9 disciplines, metadata for 3 zero-login browser utilities (CSS Flexbox & Grid Playground, WCAG 2.2 Colour Contrast & OKLCH Checker, Google SERP & 2026 Schema Previewer), and verified 2026 web standards baselines.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Razm, Reza",
+      "affiliation": "TutSearch (Hand On Web Ltd, Chester, UK)"
+    }
+  ],
+  "keywords": [
+    "web development",
+    "web accessibility",
+    "WCAG 2.2",
+    "CSS Grid",
+    "Flexbox",
+    "OKLCH",
+    "developer tutorials",
+    "open dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://tutsearch.net/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://tutsearch.net/list-of-tutorial-sites",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://tutsearch.net/tools/contrast-checker",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://tutsearch.net/tools/flexbox-grid",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://tutsearch.net/tools/meta-schema-preview",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ]
+}
